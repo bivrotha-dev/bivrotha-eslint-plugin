@@ -53,3 +53,5 @@ Biome cannot tell the browser SDK from the server SDK or follow an import, so th
 ## License
 
 Apache-2.0.
+
+Found a problem with this package or its docs? [Open an issue](https://github.com/bivrotha-dev/bivrotha-eslint-plugin/issues/new?template=sdk.yml).
