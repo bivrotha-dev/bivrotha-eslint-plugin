@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "title": "signup",
+  "properties": {
+    "plan": { "type": "string", "enum": ["free", "pro"] },
+    "seats": { "type": "integer" }
+  },
+  "required": ["plan"]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "title": "checkout_done",
+  "properties": {
+    "order_id": { "type": "string" },
+    "total": { "type": "number" },
+    "items": { "type": "array", "items": { "type": "string" } },
+    "meta": { "type": "object", "additionalProperties": true }
+  },
+  "required": ["order_id"]
+}
