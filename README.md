@@ -20,12 +20,12 @@ The rules follow imports: they check only calls on a client that comes from a `@
 
 ## Rules
 
-| Rule | In `recommended` | In `strict` | Checks |
-|---|---|---|---|
-| `bivrotha/known-event` | no (needs the plan) | no | The event name and the literal properties of a `track()` call against the plan: unknown event, unknown property, wrong type. |
-| `bivrotha/no-secret-in-client` | error | error | A `bvk_` or `bvpat_` string, a secret environment variable, or `@bivrotha/node` in client files. |
-| `bivrotha/no-pii-props` | error | error | `email`, `phone`, names, address, IP, and email-looking values in the properties of a `track()` call. |
-| `bivrotha/init-before-track` | warn | error | `track()` before `init()` in the same scope, or at module scope of a file that can load before `init()`. |
+| Rule                           | In `recommended`    | In `strict` | Checks                                                                                                                       |
+| ------------------------------ | ------------------- | ----------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| `bivrotha/known-event`         | no (needs the plan) | no          | The event name and the literal properties of a `track()` call against the plan: unknown event, unknown property, wrong type. |
+| `bivrotha/no-secret-in-client` | error               | error       | A `bvk_` or `bvpat_` string, a secret environment variable, or `@bivrotha/node` in client files.                             |
+| `bivrotha/no-pii-props`        | error               | error       | `email`, `phone`, names, address, IP, and email-looking values in the properties of a `track()` call.                        |
+| `bivrotha/init-before-track`   | warn                | error       | `track()` before `init()` in the same scope, or at module scope of a file that can load before `init()`.                     |
 
 Options:
 
@@ -39,7 +39,13 @@ Options:
 Biome 2 has no plugin API for a package, but it loads [GritQL](https://biomejs.dev/reference/gritql/) files. Copy the ones you want from `node_modules/@bivrotha/eslint-plugin/biome/` and list them in `biome.json`:
 
 ```json
-{ "plugins": ["./biome/no-secret-in-client.grit", "./biome/no-pii-props.grit", "./biome/init-before-track.grit"] }
+{
+  "plugins": [
+    "./biome/no-secret-in-client.grit",
+    "./biome/no-pii-props.grit",
+    "./biome/init-before-track.grit"
+  ]
+}
 ```
 
 The shipped `known-event.grit` checks the shape of event names (`snake_case` literals), which needs no plan. For the plan itself, generate a Biome file from your schemas:
