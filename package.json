@@ -1,6 +1,6 @@
 {
   "name": "@bivrotha/eslint-plugin",
-  "version": "0.1.0",
+  "version": "0.5.0",
   "description": "ESLint rules and Biome plugins for Bivrotha tracking code: known events, no secrets or PII in the client, init before track",
   "repository": {
     "type": "git",

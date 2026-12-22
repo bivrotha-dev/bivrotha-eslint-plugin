@@ -17,7 +17,7 @@ const rules = {
 };
 
 const plugin: ESLint.Plugin & { configs: Record<string, Linter.Config> } = {
-  meta: { name: "@bivrotha/eslint-plugin", version: "0.1.0" },
+  meta: { name: "@bivrotha/eslint-plugin", version: "0.5.0" },
   rules,
   configs: {},
 };
