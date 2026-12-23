@@ -35,7 +35,7 @@
     "@typescript-eslint/parser": "^8.0.0",
     "esbuild": "catalog:",
     "eslint": "^9.0.0",
-    "typescript": "catalog:",
+    "typescript": "6.0.3",
     "vitest": "catalog:"
   },
   "keywords": ["bivrotha", "eslint", "eslintplugin", "biome", "analytics", "tracking-plan"]
